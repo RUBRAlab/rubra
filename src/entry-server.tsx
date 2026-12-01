@@ -6,6 +6,7 @@ import { translations } from './i18n/translations'
 import { localizePath } from './i18n/paths'
 import { COPY as blogCopy } from './blog/Blog.tsx'
 import { COPY as casosCopy } from './casos/Casos.tsx'
+import { COPY as casosDeUsoCopy } from './casos-de-uso/CasosDeUso.tsx'
 import { COPY as privacidadCopy } from './Privacidad.tsx'
 import { META as usMeta } from './us/Us.tsx'
 
@@ -39,6 +40,7 @@ export const faq = {
 export const indexRoutes = [
   { path: '/blog', ...meta(blogCopy) },
   { path: '/casos', ...meta(casosCopy) },
+  { path: '/casos-de-uso', ...meta(casosDeUsoCopy) },
   { path: '/privacidad', ...meta(privacidadCopy) },
 ]
 

@@ -3,8 +3,8 @@
 // Las rutas se escriben siempre en su forma en español y se traducen al renderizar.
 export type Language = 'es' | 'en'
 
-const ES_TO_EN: Record<string, string> = { casos: 'cases', privacidad: 'privacy' }
-const EN_TO_ES: Record<string, string> = { cases: 'casos', privacy: 'privacidad' }
+const ES_TO_EN: Record<string, string> = { casos: 'cases', 'casos-de-uso': 'use-cases', privacidad: 'privacy' }
+const EN_TO_ES: Record<string, string> = { cases: 'casos', 'use-cases': 'casos-de-uso', privacy: 'privacidad' }
 
 const mapFirstSegment = (pathname: string, map: Record<string, string>) => {
   const parts = pathname.split('/')

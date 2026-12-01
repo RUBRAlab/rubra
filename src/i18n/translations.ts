@@ -223,6 +223,7 @@ export const translations = {
       links: [
         { label: 'Servicios', href: '/#servicios' },
         { label: 'Casos', href: '/casos' },
+        { label: 'Casos de uso', href: '/casos-de-uso' },
         { label: 'Método', href: '/#metodo' },
         { label: 'Blog', href: '/blog' },
         { label: 'FAQ', href: '/#faq' },
@@ -458,6 +459,7 @@ export const translations = {
       links: [
         { label: 'Services', href: '/#servicios' },
         { label: 'Case studies', href: '/casos' },
+        { label: 'Use cases', href: '/casos-de-uso' },
         { label: 'Method', href: '/#metodo' },
         { label: 'Blog', href: '/blog' },
         { label: 'FAQ', href: '/#faq' },
