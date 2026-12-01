@@ -3,19 +3,26 @@ import shotConcil from '../assets/images/casos/concil.webp'
 import shotPalomar from '../assets/images/casos/palomar.webp'
 import shotPradere from '../assets/images/casos/pradere.webp'
 import shotDesquiciado from '../assets/images/casos/desquiciado.webp'
+import shotAcacia from '../assets/images/casos/acacia.webp'
+import shotVru from '../assets/images/casos/vru.webp'
+import shotBluesky from '../assets/images/casos/bluesky.webp'
 
 /**
  * Capturas reales de los productos entregados. Las de sistemas internos se toman
  * con sesión y se publican con los datos personales difuminados: en el padrón del
  * club eso es nombre, DNI y teléfono de los 193 socios, y en el portal B2B los
- * precios por canal de la bodega. El caso de la constructora está anonimizado y no
- * tiene URL pública, así que va con el diagrama esquemático.
+ * precios por canal de la bodega. Van con el diagrama esquemático la constructora
+ * (anonimizada, sin URL pública) y la pinturería (cliente perdido: anónima, sin
+ * logo, dominio ni captura).
  */
 const SHOT_BY_SLUG: Record<string, string> = {
   'concil-producto-propio': shotConcil,
   'palomar-marin-ingenieria': shotPalomar,
   'club-deportivo-cuotas': shotPradere,
   'portal-b2b-bodega': shotDesquiciado,
+  'acacia-paisajismo': shotAcacia,
+  'marca-cosmetica-natural-mendoza': shotVru,
+  'catalogo-b2b-envases': shotBluesky,
 }
 
 export const shotForSlug = (slug: string): string | undefined => SHOT_BY_SLUG[slug]
@@ -160,6 +167,9 @@ const DOMINIO_BY_SLUG: Record<string, string> = {
   'palomar-marin-ingenieria': 'palomarmarin.com.ar',
   'club-deportivo-cuotas': 'deportivopradere.com.ar/admin',
   'portal-b2b-bodega': 'portal.desquiciado.com',
+  'acacia-paisajismo': 'acacia-gules.vercel.app',
+  'marca-cosmetica-natural-mendoza': 'vru-ritual.vercel.app',
+  'catalogo-b2b-envases': 'blueskysa.com.ar/catalogo',
 }
 
 export const CasoVisual = ({ slug, alt }: { slug: string; alt: string }) => {
