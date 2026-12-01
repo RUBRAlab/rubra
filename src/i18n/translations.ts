@@ -100,6 +100,18 @@ export const translations = {
       titleParts: ['Casos reales,', 'problemas concretos.'],
       verCaso: 'Ver el caso',
       verTodos: 'Ver todos los casos',
+      usos: {
+        titulo: '¿Buscás algo más puntual?',
+        texto: '17 tareas que ya automatizamos en negocios reales, explicadas paso a paso.',
+        cta: 'Ver casos de uso',
+        destacados: [
+          { label: 'Agente de WhatsApp', slug: 'agente-ia-whatsapp-para-negocios' },
+          { label: 'Cuotas por débito', slug: 'cobrar-cuotas-club-debito-automatico' },
+          { label: 'Gastos de obra', slug: 'control-de-gastos-de-obra' },
+          { label: 'Pedidos mayoristas', slug: 'portal-pedidos-mayoristas-b2b' },
+          { label: 'Facturación en ARCA', slug: 'facturacion-automatica-abonos-arca' },
+        ],
+      },
       items: [
         {
           slug: 'palomar-marin-ingenieria',
@@ -336,6 +348,18 @@ export const translations = {
       titleParts: ['Real case studies,', 'concrete problems.'],
       verCaso: 'View case study',
       verTodos: 'View all case studies',
+      usos: {
+        titulo: 'Looking for something more specific?',
+        texto: '17 tasks we already automated for real businesses, explained step by step.',
+        cta: 'See use cases',
+        destacados: [
+          { label: 'WhatsApp agent', slug: 'agente-ia-whatsapp-para-negocios' },
+          { label: 'Fees by direct debit', slug: 'cobrar-cuotas-club-debito-automatico' },
+          { label: 'Construction spending', slug: 'control-de-gastos-de-obra' },
+          { label: 'Wholesale orders', slug: 'portal-pedidos-mayoristas-b2b' },
+          { label: 'Automatic invoicing', slug: 'facturacion-automatica-abonos-arca' },
+        ],
+      },
       items: [
         {
           slug: 'palomar-marin-ingenieria',

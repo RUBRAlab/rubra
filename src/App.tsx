@@ -775,6 +775,29 @@ export default function App() {
                 </Reveal>
               ))}
             </div>
+
+            <Reveal className="mt-5 md:mt-6">
+              <div className="bg-white rounded-[2rem] border border-stone-200 p-6 md:p-8 flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10">
+                <div className="lg:max-w-sm shrink-0">
+                  <p className="font-display text-2xl font-semibold tracking-tight text-ink mb-2">{t.casos.usos.titulo}</p>
+                  <p className="text-stone-600 leading-relaxed">{t.casos.usos.texto}</p>
+                </div>
+                <div className="flex flex-wrap gap-2 flex-1">
+                  {t.casos.usos.destacados.map((d) => (
+                    <Link
+                      key={d.slug}
+                      to={lp(`/casos-de-uso/${d.slug}`)}
+                      className="px-4 py-2 rounded-full text-sm font-medium bg-canvas text-stone-700 border border-stone-200 hover:border-stone-300 hover:text-ink transition-colors"
+                    >
+                      {d.label}
+                    </Link>
+                  ))}
+                </div>
+                <Link to={lp('/casos-de-uso')} className={`${ghostBtn} shrink-0 bg-ink text-white border-ink hover:bg-ink-2 hover:border-ink-2`}>
+                  {t.casos.usos.cta} <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
+            </Reveal>
           </div>
         </section>
 
