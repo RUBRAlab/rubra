@@ -6,6 +6,7 @@ import { useLanguage } from '../i18n/LanguageContext'
 import { PageNav } from '../components/PageNav'
 import { SiteFooter, FloatingWhatsApp } from '../components/SiteFooter'
 import { casosDeUso, FUNCIONES, INDUSTRIAS, type Funcion, type Industria } from './data'
+import { DETALLES } from './detalles'
 
 export const COPY = {
   es: {
@@ -26,6 +27,7 @@ export const COPY = {
     ctaText: 'Contanos cuál es y te decimos si se puede automatizar, cuánto lleva y cuánto cuesta.',
     ctaLink: 'Contanos',
     verCasos: 'Ver los casos completos',
+    verDetalle: 'Ver cómo funciona',
   },
   en: {
     metaTitle: 'Use cases | RUBRA lab: what your business can automate',
@@ -45,6 +47,7 @@ export const COPY = {
     ctaText: 'Tell us which one and we’ll tell you whether it can be automated, how long it takes and what it costs.',
     ctaLink: 'Tell us',
     verCasos: 'See the full case studies',
+    verDetalle: 'See how it works',
   },
 } as const
 
@@ -117,6 +120,7 @@ export default function CasosDeUso() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
               {visibles.map((caso) => {
                 const t = caso[language]
+                const detalle = DETALLES[caso.id]
                 const industrias = caso.industrias.length
                   ? caso.industrias.map((i) => INDUSTRIAS[i][language]).join(' · ')
                   : c.todasIndustrias
@@ -130,7 +134,13 @@ export default function CasosDeUso() {
                       {FUNCIONES[caso.funcion][language]}
                     </p>
                     <h2 className="font-display text-xl md:text-2xl font-semibold tracking-tight text-ink mb-3 leading-tight">
-                      {t.titulo}
+                      {detalle ? (
+                        <Link to={lp(`/casos-de-uso/${detalle.slug}`)} className="hover:text-green-700 transition-colors">
+                          {t.titulo}
+                        </Link>
+                      ) : (
+                        t.titulo
+                      )}
                     </h2>
                     <p className="text-stone-600 leading-relaxed mb-6">{t.dolor}</p>
 
@@ -153,6 +163,14 @@ export default function CasosDeUso() {
                       <p className="text-[0.7rem] font-semibold tracking-widest text-stone-500 uppercase mb-1">{c.prueba}</p>
                       <p className="text-sm text-ink leading-snug mb-2">{t.prueba}</p>
                       <p className="text-xs text-stone-500">{industrias}</p>
+                      {detalle && (
+                        <Link
+                          to={lp(`/casos-de-uso/${detalle.slug}`)}
+                          className="inline-flex items-center gap-2 text-sm text-ink font-medium mt-4 group"
+                        >
+                          {c.verDetalle} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </Link>
+                      )}
                     </div>
                   </article>
                 )

@@ -7,6 +7,7 @@ import { localizePath } from './i18n/paths'
 import { COPY as blogCopy } from './blog/Blog.tsx'
 import { COPY as casosCopy } from './casos/Casos.tsx'
 import { COPY as casosDeUsoCopy } from './casos-de-uso/CasosDeUso.tsx'
+import { DETALLES } from './casos-de-uso/detalles'
 import { COPY as privacidadCopy } from './Privacidad.tsx'
 import { META as usMeta } from './us/Us.tsx'
 
@@ -53,4 +54,11 @@ export const postRoutes = posts.map((p) => ({
   isCaso: p.category === 'Casos',
   es: { title: `${p.title} | RUBRA`, headline: p.title, description: p.description },
   en: { title: `${p.title_en} | RUBRA`, headline: p.title_en, description: p.description_en },
+}))
+
+// Una página por caso de uso con detalle. Mismo título y descripción que usa la página.
+export const useCaseRoutes = Object.values(DETALLES).map((d) => ({
+  path: `/casos-de-uso/${d.slug}`,
+  es: { title: d.es.metaTitle, description: d.es.metaDescription, headline: d.es.h1 },
+  en: { title: d.en.metaTitle, description: d.en.metaDescription, headline: d.en.h1 },
 }))

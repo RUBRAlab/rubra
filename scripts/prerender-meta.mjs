@@ -8,7 +8,7 @@ import { pathToFileURL } from 'url'
 const SITE = 'https://www.rubra.ar'
 const dist = path.resolve('dist')
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf-8')
-const { render, postRoutes, indexRoutes, spanishOnlyRoutes, home, faq, localizePath } = await import(
+const { render, postRoutes, indexRoutes, spanishOnlyRoutes, useCaseRoutes, home, faq, localizePath } = await import(
   pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href
 )
 
@@ -86,6 +86,16 @@ const breadcrumbSchema = (route, lang) => {
   }
 }
 
+const useCaseBreadcrumb = (route, lang) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'RUBRA lab', item: urlOf('/', lang) },
+    { '@type': 'ListItem', position: 2, name: lang === 'es' ? 'Casos de uso' : 'Use cases', item: urlOf('/casos-de-uso', lang) },
+    { '@type': 'ListItem', position: 3, name: route[lang].headline, item: urlOf(route.path, lang) },
+  ],
+})
+
 const hreflang = (routePath) =>
   [
     `<link rel="alternate" hreflang="es" href="${urlOf(routePath, 'es')}" />`,
@@ -156,6 +166,7 @@ for (const lang of LANGS) {
       jsonLd(breadcrumbSchema(route, lang)),
     ])
   }
+  for (const route of useCaseRoutes) writeRoute(route.path, lang, route[lang], [jsonLd(useCaseBreadcrumb(route, lang))])
 }
 for (const route of spanishOnlyRoutes) writeRoute(route.path, 'es', route.es, [], { spanishOnly: true })
 
@@ -166,6 +177,7 @@ const pages = [
   { path: '/', lastmod: today, changefreq: 'monthly', priority: '1.0' },
   ...indexRoutes.map((r) => ({ path: r.path, lastmod: today, changefreq: 'weekly', priority: '0.9' })),
   ...postRoutes.map((r) => ({ path: r.path, lastmod: r.date, changefreq: 'monthly', priority: '0.7' })),
+  ...useCaseRoutes.map((r) => ({ path: r.path, lastmod: today, changefreq: 'monthly', priority: '0.7' })),
 ]
 const entries = [
   ...pages.flatMap((p) => LANGS.map((lang) => ({ ...p, lang }))),
