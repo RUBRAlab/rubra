@@ -777,12 +777,20 @@ export default function App() {
             </div>
 
             <Reveal className="mt-5 md:mt-6">
-              <div className="bg-white rounded-[2rem] border border-stone-200 p-6 md:p-8 flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10">
-                <div className="lg:max-w-sm shrink-0">
-                  <p className="font-display text-2xl font-semibold tracking-tight text-ink mb-2">{t.casos.usos.titulo}</p>
-                  <p className="text-stone-600 leading-relaxed">{t.casos.usos.texto}</p>
+              <div className="bg-white rounded-[2rem] border border-stone-200 p-6 md:p-8 flex flex-col gap-6">
+                <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-5">
+                  <div className="max-w-xl">
+                    <p className="font-display text-2xl font-semibold tracking-tight text-ink mb-2">{t.casos.usos.titulo}</p>
+                    <p className="text-stone-600 leading-relaxed">{t.casos.usos.texto}</p>
+                  </div>
+                  <Link
+                    to={lp('/casos-de-uso')}
+                    className="inline-flex items-center justify-center gap-2 bg-ink text-white px-7 py-4 rounded-full font-medium hover:bg-ink-2 transition-colors shrink-0 group"
+                  >
+                    {t.casos.usos.cta} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  </Link>
                 </div>
-                <div className="flex flex-wrap gap-2 flex-1">
+                <div className="flex flex-wrap gap-2 pt-5 border-t border-stone-200">
                   {t.casos.usos.destacados.map((d) => (
                     <Link
                       key={d.slug}
@@ -793,9 +801,6 @@ export default function App() {
                     </Link>
                   ))}
                 </div>
-                <Link to={lp('/casos-de-uso')} className={`${ghostBtn} shrink-0 bg-ink text-white border-ink hover:bg-ink-2 hover:border-ink-2`}>
-                  {t.casos.usos.cta} <ArrowRight className="w-4 h-4" />
-                </Link>
               </div>
             </Reveal>
           </div>
