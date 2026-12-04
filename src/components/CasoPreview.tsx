@@ -6,6 +6,9 @@ import shotDesquiciado from '../assets/images/casos/desquiciado.webp'
 import shotAcacia from '../assets/images/casos/acacia.webp'
 import shotVru from '../assets/images/casos/vru.webp'
 import shotBluesky from '../assets/images/casos/bluesky.webp'
+import shotClubAr from '../assets/images/casos/clubar.webp'
+import shotHayZonda from '../assets/images/casos/hayzonda.webp'
+import shotTomi from '../assets/images/casos/tomi.webp'
 
 /**
  * Capturas reales de los productos entregados. Las de sistemas internos se toman
@@ -23,6 +26,10 @@ const SHOT_BY_SLUG: Record<string, string> = {
   'acacia-paisajismo': shotAcacia,
   'marca-cosmetica-natural-mendoza': shotVru,
   'catalogo-b2b-envases': shotBluesky,
+  'clubar-plataforma-para-clubes': shotClubAr,
+  'hay-zonda-app-viento-zonda': shotHayZonda,
+  // Diseño del CRM en Stitch con datos ficticios: las charlas reales tienen datos de leads.
+  'tomi-asistente-de-whatsapp': shotTomi,
 }
 
 export const shotForSlug = (slug: string): string | undefined => SHOT_BY_SLUG[slug]
@@ -173,6 +180,9 @@ const DOMINIO_BY_SLUG: Record<string, string> = {
   'acacia-paisajismo': 'acacia-gules.vercel.app',
   'marca-cosmetica-natural-mendoza': 'vru-ritual.vercel.app',
   'catalogo-b2b-envases': 'blueskysa.com.ar/catalogo',
+  'clubar-plataforma-para-clubes': 'clubar.com.ar',
+  'hay-zonda-app-viento-zonda': 'hayzonda.ar/mendoza',
+  'tomi-asistente-de-whatsapp': 'crm.rubra.ar',
 }
 
 export const CasoVisual = ({ slug, alt }: { slug: string; alt: string }) => {
