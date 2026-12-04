@@ -19,9 +19,11 @@ import { post as comoElegirAgencia } from './como-elegir-agencia-de-automatizaci
 import { post as cuantoCuesta } from './cuanto-cuesta-un-software-a-medida-en-argentina'
 import { post as tiendaIA } from './tu-tienda-preparada-para-vender-desde-la-ia'
 import { post as agenteMetaWhatsApp } from './agente-de-ia-de-meta-en-whatsapp'
+import { post as casoPlatinum } from './platinum-muebles-catalogo-b2b'
 
 // El orden acá define el orden en el blog (primero = más reciente)
 export const posts = [
+  casoPlatinum,
   agenteMetaWhatsApp,
   tiendaIA,
   cuantoCuesta,
