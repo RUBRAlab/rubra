@@ -20,6 +20,9 @@ RUBRA lab es fundada y operada por Ruperto Bravo. Contacto: hola@rubra.ar.
 - [Pinturería con 5 sucursales](https://www.rubra.ar/casos/pintureria-cinco-sucursales): ecommerce de pinturería en La Rioja, entregado completo, no llegó a operar con ventas reales
 - [Club Deportivo Social Juan A. Pradere](https://www.rubra.ar/casos/club-deportivo-cuotas): sistema de socios y cuotas para un club de 86 años, pagos online
 - [Desquiciado Wines](https://www.rubra.ar/casos/portal-b2b-bodega): portal B2B mayorista para una bodega de Mendoza, con logística integrada
+- [ClubAr](https://www.rubra.ar/casos/clubar-plataforma-para-clubes): producto propio para clubes de barrio, con padrón, cuotas por débito automático, caja y app del socio (clubar.com.ar)
+- [Tomi](https://www.rubra.ar/casos/tomi-asistente-de-whatsapp): asistente de WhatsApp propio que atiende consultas y soporte de ClubAr a toda hora y deriva a una persona lo que no sabe
+- [¿Hay Zonda?](https://www.rubra.ar/casos/hay-zonda-app-viento-zonda): app gratuita propia que dice en vivo si hay viento Zonda en Cuyo, con avisos al celular y widget para medios (hayzonda.ar)
 - [CONCIL](https://www.rubra.ar/casos/concil-producto-propio): producto propio de conciliación bancaria para estudios contables (concil.ar)
 - [Fabricante de envases de vidrio](https://www.rubra.ar/casos/catalogo-b2b-envases): catálogo B2B técnico con fichas y planos descargables
 - [Palomar Marín](https://www.rubra.ar/casos/palomar-marin-ingenieria): sitio institucional para un estudio de ingeniería en Mendoza

@@ -20,9 +20,15 @@ import { post as cuantoCuesta } from './cuanto-cuesta-un-software-a-medida-en-ar
 import { post as tiendaIA } from './tu-tienda-preparada-para-vender-desde-la-ia'
 import { post as agenteMetaWhatsApp } from './agente-de-ia-de-meta-en-whatsapp'
 import { post as casoPlatinum } from './platinum-muebles-catalogo-b2b'
+import { post as casoClubAr } from './clubar-plataforma-para-clubes'
+import { post as casoHayZonda } from './hay-zonda-app-viento-zonda'
+import { post as casoTomi } from './tomi-asistente-de-whatsapp'
 
 // El orden acá define el orden en el blog (primero = más reciente)
 export const posts = [
+  casoClubAr,
+  casoTomi,
+  casoHayZonda,
   casoPlatinum,
   agenteMetaWhatsApp,
   tiendaIA,

@@ -76,7 +76,7 @@ const CLIENTS = [
   { name: 'Blue Sky', logo: logoBlueSky, url: 'https://www.blueskysa.com.ar', caso: null },
   { name: 'Concil', logo: logoConcil, url: 'https://www.concil.ar', caso: 'concil-producto-propio' },
   { name: 'Deportivo Pradere', logo: logoDeportivoPradere, url: 'https://www.deportivopradere.com.ar', caso: 'club-deportivo-cuotas' },
-  { name: 'Hay Zonda', logo: logoHayZonda, url: 'https://www.hayzonda.ar', caso: null },
+  { name: 'Hay Zonda', logo: logoHayZonda, url: 'https://www.hayzonda.ar', caso: 'hay-zonda-app-viento-zonda' },
   { name: 'Julia H', logo: logoJuliaH, url: 'https://www.juliah.com.ar', caso: null },
   { name: 'MG Estrategia Pyme', logo: logoMG, url: 'https://www.mgestrategiapyme.com.ar', caso: null },
   { name: 'Palomar Marín', logo: logoPalomarMarin, url: 'https://www.palomarmarin.com.ar', caso: 'palomar-marin-ingenieria' },
@@ -86,7 +86,7 @@ const CLIENTS = [
   { name: 'Acacia Paisajismo', logo: logoAcacia, url: null, caso: 'acacia-paisajismo' },
   { name: 'Platinum Muebles', logo: logoPlatinum, url: 'https://www.cuyoplacas.com.ar', caso: 'platinum-muebles-catalogo-b2b' },
   { name: 'Exime Construye', logo: logoExime, url: 'https://eximeconstruye.com.ar', caso: 'constructora-control-de-caja-por-obra' },
-  { name: 'ClubAr', logo: logoClubAr, url: 'https://www.clubar.com.ar', caso: null },
+  { name: 'ClubAr', logo: logoClubAr, url: 'https://www.clubar.com.ar', caso: 'clubar-plataforma-para-clubes' },
 ];
 
 const LOGO_BY_NAME: Record<string, string> = Object.fromEntries(
