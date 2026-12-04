@@ -12,7 +12,7 @@ import shotBluesky from '../assets/images/casos/bluesky.webp'
  * con sesión y se publican con los datos personales difuminados: en el padrón del
  * club eso es nombre, DNI y teléfono de los 193 socios, y en el portal B2B los
  * precios por canal de la bodega. Van con el diagrama esquemático la constructora
- * (anonimizada, sin URL pública) y la pinturería (cliente perdido: anónima, sin
+ * (sistema interno, sin URL pública) y la pinturería (cliente perdido: anónima, sin
  * logo, dominio ni captura).
  */
 const SHOT_BY_SLUG: Record<string, string> = {

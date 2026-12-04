@@ -3,7 +3,8 @@ import { BlogPost } from '../types'
 const Content = () => (
   <article>
     <p>
-      Una constructora de Mendoza maneja varias obras al mismo tiempo, cada una con su
+      <a href="https://eximeconstruye.com.ar">Exime Construye</a> es una constructora de
+      Mendoza que maneja varias obras al mismo tiempo, cada una con su
       presupuesto, su gente comprando materiales y su plata moviéndose entre cuentas en
       pesos y en dólares. La caja de todo eso se llevaba en dos apps distintas que no se
       hablaban entre sí, más una planilla aparte para lo fiscal.
@@ -32,7 +33,7 @@ const Content = () => (
       </li>
       <li>
         <strong>Billeteras bimonetarias</strong>: cada cuenta maneja pesos y dólares a la
-        vez, con el saldo calculado siempre en el momento — nunca un número guardado que se
+        vez, con el saldo calculado siempre en el momento, nunca un número guardado que se
         pueda desactualizar.
       </li>
       <li>
@@ -52,10 +53,30 @@ const Content = () => (
 
     <h2>La decisión técnica</h2>
     <p>
-      El sistema anterior tenía años de historia adentro — miles de movimientos que la
+      El sistema anterior tenía años de historia adentro: más de 4.500 movimientos y 3.000 comprobantes de 16 obras que la
       constructora necesitaba conservar, no perder en una migración a cero. Se reusó ese
       modelo de datos como punto de partida y se migró el historial completo a la base
       nueva, así el equipo no pierde ni un movimiento viejo al cambiar de sistema.
+    </p>
+
+    <h2>Después vino el registro de inversores</h2>
+    <p>
+      Con la caja ordenada apareció el paso siguiente. Los aportes de los inversores
+      estaban cargados como ingresos sueltos, sin decir de quién era cada uno. Sumamos
+      un registro de inversores: cada aporte queda vinculado a su inversor y a su obra,
+      con el saldo en pesos y en dólares por separado.
+    </p>
+    <p>
+      De los aportes históricos, la mayoría se vinculó sola cruzando obra, fecha, monto
+      y moneda contra las planillas viejas. El resto lo asigna el equipo desde la
+      pantalla, de a uno.
+    </p>
+
+    <h2>Cómo se trabajó</h2>
+    <p>
+      Precio cerrado y por fases. La primera estuvo en producción en semanas, con el
+      equipo de Exime probándola con datos reales y mandando devoluciones por audio. Lo
+      que pidieron en cada tanda quedó resuelto en el día.
     </p>
 
     <h2>Dónde está hoy</h2>
@@ -74,8 +95,9 @@ const Content = () => (
 const ContentEn = () => (
   <article>
     <p>
-      A construction company in Mendoza, Argentina runs several job sites at once, each
-      with its own budget, its own people buying materials, and its own money moving
+      <a href="https://eximeconstruye.com.ar">Exime Construye</a> is a construction
+      company in Mendoza, Argentina that runs several job sites at once, each with its
+      own budget, its own people buying materials, and its own money moving
       between accounts in pesos and dollars. All of that cash flow lived in two different
       apps that didn't talk to each other, plus a separate spreadsheet for tax records.
     </p>
@@ -123,10 +145,30 @@ const ContentEn = () => (
 
     <h2>The technical decision</h2>
     <p>
-      The previous system held years of history - thousands of transactions the company
+      The previous system held years of history - more than 4,500 transactions and 3,000 receipts across 16 job sites that the company
       needed to keep, not lose in a clean-slate migration. We reused that data model as a
       starting point and migrated the full history into the new database, so the team
       doesn't lose a single old transaction in the switch.
+    </p>
+
+    <h2>Then came the investor ledger</h2>
+    <p>
+      With cash under control, the next step showed up. Investor contributions were
+      logged as loose income, with no record of who each one belonged to. We added an
+      investor ledger: every contribution is tied to its investor and its job site,
+      with separate balances in pesos and dollars.
+    </p>
+    <p>
+      Most historical contributions were matched automatically by cross-checking job
+      site, date, amount and currency against the old spreadsheets. The team assigns the
+      rest from the screen, one by one.
+    </p>
+
+    <h2>How we worked</h2>
+    <p>
+      Fixed price, in phases. The first one was live in weeks, with the Exime team
+      testing it on real data and sending feedback as voice notes. What they asked for
+      in each round was solved the same day.
     </p>
 
     <h2>Where it stands today</h2>
@@ -148,13 +190,13 @@ export const post: BlogPost = {
   title: 'De anotar la caja de cada obra a mano a un control con aprobación en tiempo real',
   title_en: 'From tracking each job site\'s cash by hand to real-time approval control',
   description:
-    'Una constructora manejaba la caja de sus obras en dos apps que no se hablaban. Le construimos un sistema con billeteras bimonetarias, presupuesto por obra y flujo de aprobación comprador→tesorero.',
+    'Exime Construye manejaba la caja de sus obras en dos apps que no se hablaban. Le construimos un sistema con billeteras bimonetarias, presupuesto por obra, flujo de aprobación comprador→tesorero y registro de inversores.',
   description_en:
-    'A construction company tracked its job sites\' cash across two apps that didn\'t talk to each other. We built them a system with dual-currency accounts, per-job budgets, and a buyer-to-treasurer approval workflow.',
+    'Exime Construye tracked its job sites\' cash across two apps that didn\'t talk to each other. We built them a system with dual-currency accounts, per-job budgets, a buyer-to-treasurer approval workflow, and an investor ledger.',
   date: '2026-09-18',
   category: 'Casos',
   category_en: 'Case study',
-  readTime: 3,
+  readTime: 4,
   content: Content,
   content_en: ContentEn,
 }
