@@ -31,6 +31,8 @@ import logoPeregrina from './assets/images/clients/peregrina.webp';
 import logoPulsoWines from './assets/images/clients/pulso-wines.webp';
 import logoDesquiciado from './assets/images/clients/desquiciado.webp';
 import logoAcacia from './assets/images/clients/acacia.webp';
+import logoPlatinum from './assets/images/clients/platinum.webp';
+import logoExime from './assets/images/clients/exime.webp';
 import { PantallasStrip } from './components/PantallasStrip';
 import { Telefono, Ventana } from './components/Mockup';
 import svcTienda from './assets/images/pantallas/genial-catalogo.webp';
@@ -81,6 +83,8 @@ const CLIENTS = [
   { name: 'Pulso Wines', logo: logoPulsoWines, url: 'https://www.pulsowines.com.ar', caso: null },
   { name: 'Desquiciado', logo: logoDesquiciado, url: 'https://desquiciado.com', caso: 'portal-b2b-bodega' },
   { name: 'Acacia Paisajismo', logo: logoAcacia, url: null, caso: 'acacia-paisajismo' },
+  { name: 'Platinum Muebles', logo: logoPlatinum, url: 'https://www.cuyoplacas.com.ar', caso: 'platinum-muebles-catalogo-b2b' },
+  { name: 'Exime Construye', logo: logoExime, url: 'https://eximeconstruye.com.ar', caso: null },
 ];
 
 const LOGO_BY_NAME: Record<string, string> = Object.fromEntries(
